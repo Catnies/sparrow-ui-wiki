@@ -5,11 +5,14 @@ sidebar_label: Installation
 
 ## Compatibility
 
-| Item | Requirement |
-|---|---|
-| Server | Paper or Folia; Spigot support is experimental |
-| Minecraft | `1.21.4` ~ `26.3`. **One artifact covers the whole range**, no per-version dependencies |
-| Java | The library is compiled for Java 21; at runtime use the Java version your server build requires |
+One Sparrow UI artifact covers all supported versions of Paper and Folia. Support for Paper `26.4` starts with `beta.39`.
+
+| Minecraft version | Paper | Folia |
+|:-----------------:|:-----:|:-----:|
+| `1.21.11` ~ `26.3` | ✅ | ✅ |
+| `26.4` | ✅ | Unverified |
+
+Sparrow UI is compiled for Java 21. At runtime, use the Java version required by your server build.
 
 :::note[Running on Spigot]
 Spigot support is still experimental. The examples in this wiki use Paper APIs such as Paper's `DataComponentTypes` and Adventure's `Component`; on Spigot, replace them with `ItemMeta` and the other APIs Spigot provides.
